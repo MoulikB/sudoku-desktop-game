@@ -23,7 +23,7 @@
          <children>
             <!-- Difficulty Level Label -->
             <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="30.0" prefWidth="602.0"
-               text="%DIFFICULTY_LEVEL">
+               text="MOULIK">
                <VBox.margin>
                   <Insets />
                </VBox.margin>
